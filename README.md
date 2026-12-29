@@ -13,7 +13,7 @@ Currently working at BlackRock.
 
 ## Technologies
 Python | Java | SQL | React | TypeScript
-Streamlit | LangChain | LangGraph | Git
+Streamlit | LangChain | LangGraph 
 
 ## Featured Projects
 - Multi-Agent LLM Assistant
