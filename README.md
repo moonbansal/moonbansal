@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Moon!
 
-<!--
-**moonbansal/moonbansal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Financial Engineer | Software & AI Enthusiast
 
-Here are some ideas to get you started:
+BITS Pilani — Mathematics & Electrical Engineering
+Currently working at BlackRock.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Interest
+- Financial Engineering & Index Construction
+- Software Engineering
+- Generative AI & Agentic Systems
+- Data Engineering & Analytics
+
+## Technologies
+Python | Java | SQL | React | TypeScript
+Streamlit | LangChain | LangGraph | Git
+
+## Featured Projects
+- Multi-Agent LLM Assistant
+- Financial Analytics Dashboard
+- [Future Project]
+
+## Connect
+LinkedIn | Portfolio | Email
