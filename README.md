@@ -21,4 +21,4 @@ Streamlit | LangChain | LangGraph
 - [Future Project]
 
 ## Connect
-LinkedIn | Portfolio | Email
+LinkedIn | [Portfolio](https://moonbansal.streamlit.app) | Email
