@@ -16,4 +16,4 @@ Python | Java | SQL | React | TypeScript
 Streamlit | LangChain | LangGraph 
 
 ## Check out more details
-[Portfolio](https://moonbansal.streamlit.app) 
+[Portfolio - Moon Bansal](https://moonbansal.streamlit.app) 
