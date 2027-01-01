@@ -15,10 +15,5 @@ Currently working at BlackRock.
 Python | Java | SQL | React | TypeScript
 Streamlit | LangChain | LangGraph 
 
-## Featured Projects
-- Multi-Agent LLM Assistant
-- Financial Analytics Dashboard
-- [Future Project]
-
-## Connect
-LinkedIn | [Portfolio](https://moonbansal.streamlit.app) | Email
+## Check out more details
+[Portfolio](https://moonbansal.streamlit.app) 
